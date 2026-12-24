@@ -2,7 +2,7 @@
   "name": "keydris-manufact-template",
   "type": "module",
   "engines": {
-    "node": ">=22.22.2"
+    "node": ">=24.24.0"
   },
   "version": "1.0.0",
   "description": "an mcp-use server with Keydris kit reader middleware",
