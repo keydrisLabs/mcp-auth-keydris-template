@@ -3,7 +3,7 @@
 **A template for building credential-free MCP servers with [mcp-use](https://mcp-use.com/), with the Keydris kit reader wired in as middleware. The server holds no API key, no PAT, no secret of any kind: it redeems a single-use, action-scoped KIT action token for the credential each tool call needs, at call time.**
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-![Node](https://img.shields.io/badge/Node-22+-5FA04E?logo=node.js&logoColor=white)
+![Node](https://img.shields.io/badge/Node-24.24.0+-5FA04E?logo=node.js&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?logo=typescript&logoColor=white)
 ![mcp-use](https://img.shields.io/badge/mcp--use-2.4-purple)
 [![Discord](https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white)](https://discord.gg/mHN8z7qYRV)
@@ -70,7 +70,7 @@ For each `tools/call`, the server redeems the single-use **KIT action token** th
 ### Prerequisites
 
 - A [Keydris](https://keydris.com/) account, and the gateway URL it gives you to redeem against
-- Node 22+
+- Node 24.24.0+
 
 ### Run the development server
 
